@@ -1,53 +1,53 @@
 // Personalize este arquivo. Links vazios não são publicados como links reais.
 export const profile = {
   name: 'Erik Pungartnik Handel',
-  role: 'Desenvolvedor(a) front-end',
+  role: 'Desenvolvedor front-end',
   initials: 'EPH',
   summary: 'Portifólio contendo projetos desenvolvidos na jornada de webdev',
-  about: 'Escreva aqui sua trajetória, o que despertou seu interesse por tecnologia e quais desafios você gosta de resolver. Conte um pouco sobre sua formação e seus próximos objetivos profissionais.',
-  location: 'Sua cidade, Brasil',
-  email: '',
-  github: ''
-  , linkedin: '',
-  photo: ''
+  about: 'Formado em Medicina Veterinária, explorando uma mudança de carreira voltada para a área de desenvolvimento web. Sempre fui apaixonado por computadores, jogos, e tenho ampla experiência com software. Agora, estou ingressando na parte técnica e dando os primeiros passos na programação.',
+  location: 'Ilhéus, Brasil',
+  email: 'erikphandel@gmail.com',
+  github: 'https://github.com/erikphandel',
+  linkedin: '',
+  photo: "/images/profile_pic.jpg"
 };
-// Os três projetos abaixo são exemplos: substitua pelos trabalhos reais do curso.
+// Após a entrega desse exercício, eu vou focar em programar projetos que possam preencher melhor este portifolio. Para fins desse exercício, só vou colocar os outros exercícios da EBAC e outros projetos que eu fiz para aprendizado.
 export const projects = [
   {
     id: 1,
-    title: 'Loja virtual',
-    category: 'E-commerce',
-    description: 'Exemplo de uma experiência de compra com catálogo, filtros e carrinho de produtos.',
-    tech: ['React', 'JavaScript', 'CSS Modules'],
-    image: '/images/shop.svg',
-    repo: '',
-    demo: '',
-    details: 'Substitua este exemplo por um projeto do curso. Descreva o problema, sua contribuição, as funcionalidades implementadas e o que você aprendeu.',
-    learning: 'Sugestão: componentização, gerenciamento de estado e filtros de produtos.'
+    title: 'Lista de Tarefas',
+    category: 'Utilitários',
+    description: 'Exemplo de uma lista de tarefas com funcionalidades de criação, edição e exclusão.',
+    tech: ['React', 'JavaScript', 'Jest', 'Node.js', 'Typescript', 'Vercel'],
+    image: '/images/lista_tarefas.png',
+    repo: 'https://github.com/erikphandel/ListaTarefas',
+    demo: 'https://lista-tarefas-xi.vercel.app/',
+    details: 'Aplicativo de listagem de tarefas simples para fim de exercício de uso de testes em Jest e Testing Library, e para exercício de implementação de pipeline CI/CD para curso da EBAC.',
+    learning: 'Utilização de Jest e Testing Library para testes unitários e de integração, além de implementação de pipeline CI/CD com Vercel.'
   },
   {
     id: 2,
-    title: 'Painel financeiro',
-    category: 'Dashboard',
-    description: 'Exemplo de um painel para organizar receitas, despesas e visualizar um resumo financeiro.',
-    tech: ['React', 'JavaScript', 'CSS Modules'],
+    title: 'Blog de artigos',
+    category: 'Pessoal',
+    description: 'Um blog de artigos fictícios sobre viagens, para exercício de uso de rotas dinânimcas e metadata.',
+    tech: ['React', 'JavaScript', 'Router', 'Tailwind', 'ESLint'],
     image: '/images/dashboard.svg',
-    repo: '',
+    repo: 'https://github.com/erikphandel/Artigos',
     demo: '',
-    details: 'Adicione aqui o contexto do seu segundo projeto e explique as decisões de desenvolvimento. Inclua capturas de tela reais no lugar desta ilustração.',
-    learning: 'Sugestão: formulários, validação de dados e apresentação de informações.'
+    details: 'Exercício de implementação de rotas dinâmicas e metadata para curso da EBAC. O blog contém artigos fictícios sobre viagens, com páginas individuais para cada artigo, além de uma página de listagem de artigos.',
+    learning: 'Implementação de rotas dinâmicas e metadata, além de boas práticas de linting com ESLint e estilização com Tailwind CSS.'
   },
   {
     id: 3,
-    title: 'Organizador de tarefas',
-    category: 'Aplicação web',
-    description: 'Exemplo de uma aplicação para acompanhar tarefas e organizar a rotina em um só lugar.',
-    tech: ['React', 'JavaScript', 'CSS Modules'],
+    title: 'Front-end de e-commerce',
+    category: 'E-commerce',
+    description: 'Frontend de um e-commerce fictício, com listagem de produtos, carrinho de compras e checkout.',
+    tech: ['React', 'JavaScript', 'Typescript', 'ESLint'],
     image: '/images/tasks.svg',
-    repo: '',
+    repo: 'https://github.com/erikphandel/react-course',
     demo: '',
-    details: 'Apresente seu terceiro projeto do curso, suas principais funcionalidades e como ele ajudou a consolidar seus conhecimentos.',
-    learning: 'Sugestão: eventos, persistência local e interfaces responsivas.'
+    details: 'Exercício do SuperSimpleDev de React.',
+    learning: 'Prática de fundamentos de React, hooks, e gerenciamento de estado.'
   }
 ];
 export const skills = [
