@@ -1,11 +1,11 @@
 import React from 'react';
 import s from '../../App.module.css';
 
-export default function Footer({ name }) {
+export default function Footer({ name, t }) {
   return (
     <footer className={s.footer}>
       <span>{new Date().getFullYear()} {name}</span>
-      <a href="#inicio">Voltar ao início</a>
+      <a href="#inicio">{t.back}</a>
     </footer>
   );
 }

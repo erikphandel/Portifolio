@@ -1,15 +1,15 @@
 import React from 'react';
 import s from '../App.module.css';
 
-export default function Skills({ skills }) {
+export default function Skills({ t }) {
   return (
     <section id="habilidades" className={s.section}>
-      <h2>Habilidades</h2>
+      <h2>{t.sections.habilidades}</h2>
       <p className={s.sectionText}>
-        Tecnologias e conhecimentos que utilizo nos projetos.
+        {t.skillIntro}
       </p>
       <ul className={s.skills}>
-        {skills.map(skill => (
+        {t.skills.map(skill => (
           <li key={skill.name}>
             <h3>{skill.name}</h3>
             <p>{skill.detail}</p>
